@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sharren Samantha — Portfolio</title>
+  <meta name="description" content="Sharren Samantha is a designer and developer focused on UI and product design, frontend implementation, early-stage product support, and community-led projects.">
+  <meta name="author" content="Sharren Samantha">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="hero">
+    <div class="hero-inner">
+
+      <!-- Dark mode toggle -->
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4" fill="currentColor"/>
+          <line x1="12" y1="2" x2="12" y2="5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <line x1="12" y1="19" x2="12" y2="22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <line x1="2" y1="12" x2="5" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <line x1="19" y1="12" x2="22" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <line x1="4.2" y1="4.2" x2="6.3" y2="6.3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <line x1="17.7" y1="17.7" x2="19.8" y2="19.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <line x1="4.2" y1="19.8" x2="6.3" y2="17.7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <line x1="17.7" y1="6.3" x2="19.8" y2="4.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+          <path fill="currentColor" d="M21.7 15.3a9.9 9.9 0 1 1-11.4-11.4 7 7 0 0 0 9.9 9.9 7.5 7.5 0 0 0 1.5 1.5z"/>
+        </svg>
+      </button>
+
+    <div class="hero-header fade-in">
+      <div class="photo-wrap" aria-hidden="true">
+        <img class="photo" src="poker.jpeg" alt="Sharren Samantha">
+        <svg class="dashed" viewBox="0 0 220 220" aria-hidden="true">
+          <circle cx="110" cy="110" r="100" fill="none" stroke="#d0d0d0" stroke-width="6" stroke-dasharray="8 12" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div>
+        <h1 class="headline">
+          Hi, I'm <span class="name">Sharren Samantha， 王金心</span>
+        </h1>
+        <p class="tagline">IB Diploma Awardee | Designer, Developer, Community builder</p>
+      </div>
+    </div>
+    
+      <!-- Capability Chips -->
+      <div class="capabilities">
+        <span class="chip">UI and Product Design</span>
+        <span class="chip">Frontend Implementation</span>
+        <span class="chip">Early-Stage Product and Business Support</span>
+        <span class="chip">Community and Project Coordination</span>
+      </div>
+
+
+      <div class="buttons-grid fade-in delay-1">
+        <button class="pill pill--lilac" onclick="openLink('https://instagram.com/sharrenwang_/')">
+          <span class="label">Instagram</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 6.3A4.7 4.7 0 1 0 16.7 13 4.7 4.7 0 0 0 12 8.3zM18.4 6.1a1.1 1.1 0 1 0 1.1 1.1 1.1 1.1 0 0 0-1.1-1.1z" fill="currentColor"/></svg>
+        </button>
+
+        <button class="pill pill--blue" onclick="openLink('https://www.facebook.com/samantha.rrainbow')">
+          <span class="label">Facebook</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.5 9.9v-7h-2.2V12h2.2V9.6c0-2.1 1.3-3.3 3.2-3.3.9 0 1.8.16 1.8.16v2h-1c-1 0-1.3.62-1.3 1.3V12h2.4l-.38 2.9h-2v7A10 10 0 0 0 22 12z" fill="currentColor"/></svg>
+        </button>
+
+        <button class="pill pill--green" onclick="openLink('https://www.linkedin.com/in/sharrensamantha12/')">
+          <span class="label">LinkedIn</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.7v1.6h.05c.52-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6v7.4h-4v-6.5c0-1.6 0-3.6-2.2-3.6-2.2 0-2.5 1.6-2.5 3.5V21H10z" fill="currentColor"/></svg>
+        </button>
+
+        <button class="pill pill--pink" onclick="openLink('https://www.youtube.com/@spleshiiehh')">
+          <span class="label">YouTube</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 7.2a3 3 0 0 0-2.1-2.12C19.6 4.5 12 4.5 12 4.5s-7.6 0-9.4.58A3 3 0 0 0 .5 7.2 31.9 31.9 0 0 0 0 12a31.9 31.9 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.12C4.4 19.5 12 19.5 12 19.5s7.6 0 9.4-.58a3 3 0 0 0 2.1-2.12A31.9 31.9 0 0 0 24 12a31.9 31.9 0 0 0-.5-4.8zM9.8 15.2V8.8L15.7 12z" fill="currentColor"/></svg>
+        </button>
+
+        <button class="pill pill--peach" onclick="openLink('mailto:sharrensamantha@gmail.com')">
+          <span class="label">Contact</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5L4 8V6l8 5 8-5z" fill="currentColor"/></svg>
+        </button>
+      </div>
+
+
+<!-- My Projects -->
+<h2 class="section-title">My Projects</h2>
+<div class="projects-grid">
+  <!-- Threadsage -->
+  <div class="project-card" data-image="Threadsage ss.png">
+    <div class="project-image-wrap">
+      <img src="Threadsage ss.png" alt="Threadsage UI design" class="project-image">
+    </div>
+    <h3 class="project-title">Threadsage.co</h3>
+    <p class="project-desc">fashion AI platform<br>
+      <span class="tech-tag">React Native • Figma • JavaScript</span>
+    </p>
+    <button class="project-btn" onclick="openLink('https://docs.google.com/document/d/1or1iFGBKOBO8loApJMoGBjSwpwQmq22FbsT2fKdz5_U/edit?usp=sharing')">View Proposal →</button>
+  </div>
+
+  <!-- Handspeak -->
+  <div class="project-card" data-image="Handspeak ss.png">
+    <div class="project-image-wrap">
+      <img src="Handspeak ss.png" alt="Handspeak AI concept" class="project-image">
+    </div>
+    <h3 class="project-title">Handspeak</h3>
+    <p class="project-desc">sign language AI model + mobile UI/UX<br>
+      <span class="tech-tag">Figma • Python • AI Model</span>
+    </p>
+    <button class="project-btn" onclick="openLink('###')">View Project →</button>
+  </div>
+
+  <!-- ICTUZ -->
+  <div class="project-card" data-image="ictuz.png">
+    <div class="project-image-wrap">
+      <img src="ictuz.png" alt="ICTUZ website" class="project-image">
+    </div>
+    <h3 class="project-title">ICTUZ</h3>
+    <p class="project-desc">Helped web development<br>
+      <span class="tech-tag">A•B</span>
+    </p>
+    <button class="project-btn" onclick="openLink('https://ictuz.com/')">View Site →</button>
+  </div>
+
+    <!-- new -->
+  <div class="project-card" data-image="new.png">
+    <div class="project-image-wrap">
+      <img src="new.png" alt="new" class="project-image">
+    </div>
+    <h3 class="project-title">new</h3>
+    <p class="project-desc">new<br>
+      <span class="tech-tag">A•B</span>
+    </p>
+    <button class="project-btn" onclick="openLink('new')">View Site →</button>
+  </div>
+</div>
+
+
+<!-- Leadership & Volunteering -->
+<h2 class="section-title">Leadership & Volunteering</h2>
+<div class="projects-grid">
+    <!-- CWL -->
+  <div class="project-card" data-image="cwl.png">
+    <div class="project-image-wrap">
+      <img src="cwl.png" alt="Caring With Love" class="project-image">
+    </div>
+    <h3 class="project-title">Caring With Love (CWL)</h3>
+    <p class="project-desc">Co-Led an 8-person team; created funding proposals and managed community health initiatives.<br>
+      <span class="tech-tag">A•B</span>
+    </p>
+    <button class="project-btn" onclick="openLink('new')">Learn More →</button>
+  </div>
+
+    <!-- HSA -->
+  <div class="project-card" data-image="hsa.png">
+    <div class="project-image-wrap">
+      <img src="hsa.png" alt="Healthy Steps Ahead" class="project-image">
+    </div>
+    <h3 class="project-title">Healthy Steps Ahead (HSA.ID)</h3>
+    <p class="project-desc">Managed influencer budgets and promoted healthy lifestyles via Instagram campaigns.<br>
+      <span class="tech-tag">A•B</span>
+    </p>
+    <button class="project-btn" onclick="openLink('https://www.instagram.com/healthy.steps.ahead/')">See Campaign →</button>
+  </div>
+
+    <!-- UNHCR -->
+</div>
+
+            <!-- Education & Experience -->
+      <h2 class="section-title">Education</h2>
+      <div class="timeline timeline--clean">
+        <div class="timeline-item">
+          <div class="timeline-date">2024 – Present</div>
+          <div class="timeline-content">
+            <h3 class="timeline-title">Bachelor of Commerce, Beijing Institute of Technology</h3>
+            <p class="timeline-desc">International trade and economics</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-date">2021 – 2024</div>
+          <div class="timeline-content">
+            <h3 class="timeline-title">IB Diploma, Sekolah Pelita Harapan</h3>
+            <p class="timeline-desc">HL: English A, Math AI, Business Management</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-date">2018</div>
+          <div class="timeline-content">
+            <h3 class="timeline-title">MaxxCoffee Barista Programme</h3>
+            <p class="timeline-desc">Coffee brewing training, 2 months</p>
+          </div>
+        </div>
+      </div>
+
+     <h2 class="section-title">Work Experience</h2>
+    <div class="timeline timeline--clean">
+      <div class="timeline-item">
+        <div class="timeline-date">Oct 2025 – Present</div>
+        <div class="timeline-content">
+          <h3 class="timeline-title">Tour Guide, Seek Tour & Panorama Tour</h3>
+          <p class="timeline-desc">Guided international groups across China; languages: Mandarin, English, Indonesian</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">Nov 2025 – Present</div>
+        <div class="timeline-content">
+          <h3 class="timeline-title">English Teacher, KIDSART</h3>
+          <p class="timeline-desc">Taught 40+ students (ages 9–13) using project-based learning</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">May 2022 – Jun 2024</div>
+        <div class="timeline-content">
+          <h3 class="timeline-title">Mental Resilience Support, Siloam Hospitals</h3>
+          <p class="timeline-desc">Delivered programs to 200+ corporate clients</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">Jun 2022 – Mar 2024</div>
+        <div class="timeline-content">
+          <h3 class="timeline-title">Village Health Initiative, Caring With Love</h3>
+          <p class="timeline-desc">Funded and built a community badminton court</p>
+        </div>
+      </div>
+    </div>
+
+      <h2 class="section-title">Skills & Achievements</h2>
+        <div class="skills-section">
+          <div class="skills-group">
+            <h3 class="skills-group-title">Certifications & Languages</h3>
+            <ul class="skills-list">
+              <li>IELTS 7.5</li>
+              <li>HSK 4 (Mandarin)</li>
+            </ul>
+          </div>
+
+          <div class="skills-group">
+            <h3 class="skills-group-title">Technical Skills</h3>
+            <ul class="skills-list">
+              <li>Python</li>
+              <li>JavaScript</li>
+              <li>UI/UX Design</li>
+            </ul>
+          </div>
+
+          <div class="skills-group">
+            <h3 class="skills-group-title">Projects & Competitions</h3>
+            <ul class="skills-list">
+              <li>Twitch Streamer</li>
+              <li>IB Design & Architecture Exhibition</li>
+              <li>UNHCR Contributor</li>
+              <li>UNSW Global Sciences</li>
+              <li>Theory of Knowledge Competition</li>
+              <li>Cesim Business Simulation</li>
+              <li>Zhengdabei Business Innovation</li>
+            </ul>
+          </div>
+
+          <div class="skills-group">
+            <h3 class="skills-group-title">Other Talents</h3>
+            <ul class="skills-list">
+              <li>Musical Theatre Actor</li>
+              <li>MaxxCoffee Certified Barista</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
