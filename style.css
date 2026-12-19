@@ -65,7 +65,7 @@ html, body {
   height: 100%;
   margin: 0;
   background: var(--bg);
-  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial;
+  font-family: 'Nunito Sans', system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial;
   overflow-x: hidden;
 }
 
@@ -168,7 +168,7 @@ body::before {
 /* Headline animation */
 .headline {
   margin: 0;
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', 'Noto Serif SC', serif;
   font-weight: 700;
   letter-spacing: -0.02em;
   color: var(--text);
@@ -188,7 +188,7 @@ body::before {
   font-size: 52px;
   font-weight: 800;
   margin-left: 8px;
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', 'Noto Serif SC', serif;
 }
 
 
@@ -222,7 +222,7 @@ body::before {
   gap: 12px;
   padding: 12px 24px;
   border-radius: 36px;
-  font-family: Inter, system-ui;
+  font-family: 'Nunito Sans', system-ui;
   font-weight: 600;
   font-size: 17px;
   cursor: pointer;
@@ -297,7 +297,7 @@ body::before {
 .chip {
   background: rgba(0, 0, 0, 0.06);
   color: var(--muted);
-  font-family: 'Inter', sans-serif;
+  font-family: 'Nunito Sans', sans-serif;
   font-size: 14px; /* slightly smaller */
   font-weight: 500;
   padding: 5px 12px;
@@ -366,7 +366,7 @@ body::before {
 .section-title {
   margin-top: 60px;
   margin-bottom: 28px;
-  font-family: 'Playfair Display', serif;
+  font-family: 'Cormorant Garamond', 'Noto Serif SC', serif;
   font-weight: 700;
   font-size: 40px;
   color: var(--text);
@@ -399,7 +399,7 @@ body::before {
 }
 
 .project-title {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Nunito Sans', sans-serif;
   font-weight: 700;
   font-size: 22px;
   margin: 0 0 12px 0;
@@ -407,7 +407,7 @@ body::before {
 }
 
 .project-desc {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Nunito Sans', sans-serif;
   font-size: 17px;
   line-height: 1.5;
   color: var(--muted);
@@ -470,7 +470,7 @@ body::before {
 }
 
 .timeline-date {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Nunito Sans', sans-serif;
   font-size: 15px;
   color: var(--muted);
   line-height: 1.4;
@@ -484,7 +484,7 @@ body::before {
 }
 
 .timeline-title {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Nunito Sans', sans-serif;
   font-weight: 700;
   font-size: 19px;
   color: var(--text);
@@ -493,7 +493,7 @@ body::before {
 }
 
 .timeline-desc {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Nunito Sans', sans-serif;
   font-size: 16px;
   color: var(--muted);
   margin: 0;
@@ -511,7 +511,7 @@ body::before {
 }
 
 .skills-group-title {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Nunito Sans', sans-serif;
   font-weight: 700;
   font-size: 20px;
   color: var(--text);
@@ -532,7 +532,7 @@ body::before {
   border: 1px solid rgba(0,0,0,0.08);
   border-radius: 20px;
   padding: 6px 16px;
-  font-family: 'Inter', sans-serif;
+  font-family: 'Nunito Sans', sans-serif;
   font-size: 16px;
   color: var(--muted);
   transition: all 0.2s ease;
@@ -604,7 +604,7 @@ body::before {
   transform: translateX(-50%) translateY(20px);
   background: rgba(0, 0, 0, 0.75);
   color: white;
-  font-family: 'Inter', sans-serif;
+  font-family: 'Nunito Sans', sans-serif;
   font-weight: 600;
   font-size: 18px;
   padding: 8px 20px;
@@ -623,7 +623,7 @@ body::before {
   display: inline-block;
   background: rgba(0, 0, 0, 0.08);
   color: var(--muted);
-  font-family: 'Inter', sans-serif;
+  font-family: 'Nunito Sans', sans-serif;
   font-size: 14px;
   padding: 4px 12px;
   border-radius: 20px;
@@ -632,3 +632,30 @@ body::before {
 [data-theme="dark"] .tech-tag {
   background: rgba(255, 255, 255, 0.08);
 }
+
+/* ===== Links styled as buttons ===== */
+a.pill, a.project-btn { text-decoration: none; }
+a.project-btn { display: inline-block; }
+a.pill:focus-visible, a.project-btn:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
+
+
+/* Misty blue theme: pearl, navy, coastal. Loaded after style.css */
+:root{--bg:#EEF2F6;--text:#1C2440;--muted:#4A5873;--card-bg:#fff;--line:rgba(127,147,179,.35)}
+[data-theme="dark"]{--bg:#141A2E;--text:#EEF2F6;--muted:#B9C6DB;--card-bg:#1C2440;--line:rgba(185,198,219,.25)}
+body{background:var(--bg);color:var(--text);font-family:'Nunito Sans',system-ui,sans-serif}
+h1,h2,h3,.name{font-family:'Cormorant Garamond','Noto Serif SC',serif;letter-spacing:.01em}
+.project-card{border:1px solid var(--line);border-radius:18px;box-shadow:0 6px 20px rgba(28,36,64,.06);background:var(--card-bg)}
+.project-btn{border-color:var(--text);color:var(--text)}
+.project-btn:hover{background:var(--text);color:var(--bg)}
+.tech-tag,.timeline-desc,.project-desc{color:var(--muted)}
+.pill{background:#DCE7F3!important;color:#1C2440!important;border:1px solid var(--line)}
+[data-theme="dark"] .pill{background:#26304F!important;color:#EEF2F6!important}
+.chip{background:rgba(127,147,179,.18);color:var(--text)}
+.skills-list li{border-color:var(--line);color:var(--text)}
+.dashed circle,.dashed ellipse{stroke:#7F93B3}
+.section-title::after{content:"";display:block;width:112px;height:14px;margin:10px auto 0;background:radial-gradient(circle at 40% 38%,#fff 0 14%,#E6E3DD 30%,#AFC8E6 55%,transparent 58%) 0 0/16px 14px repeat-x}
+.theme-toggle{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg fill='%23DCE7F3' stroke='%237F93B3' stroke-width='.8'%3E%3Cpath d='M20 1Q27 13 20 20Q13 13 20 1Z' transform='rotate(0 20 20)'/%3E%3Cpath d='M20 1Q27 13 20 20Q13 13 20 1Z' transform='rotate(90 20 20)'/%3E%3Cpath d='M20 1Q27 13 20 20Q13 13 20 1Z' transform='rotate(180 20 20)'/%3E%3Cpath d='M20 1Q27 13 20 20Q13 13 20 1Z' transform='rotate(270 20 20)'/%3E%3C/g%3E%3C/svg%3E") center/92% no-repeat;border:0;border-radius:50%;color:#1C2440;box-shadow:none}
+[data-theme="dark"] .theme-toggle{background-color:#1C2440;color:#1C2440}
+.penguin{text-align:center;padding:40px 0 24px}
+.penguin svg{transition:transform .3s ease}.penguin:hover svg{transform:translateY(-4px) rotate(-4deg)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
