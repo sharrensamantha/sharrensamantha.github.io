@@ -68,3 +68,15 @@ document.addEventListener('click', (e) => {
     modal.classList.add('active');
   }
 });
+// === Contact: local time, copy email, mailto form ===
+(function(){
+  var t=document.getElementById('localTime');
+  if(t){var tick=function(){t.textContent=new Date().toLocaleTimeString('en-GB',{timeZone:'Europe/Madrid',hour:'2-digit',minute:'2-digit'})+' CET';};tick();setInterval(tick,30000);}
+  var email='sharrensamantha@gmail.com',cb=document.getElementById('copyEmail');
+  if(cb){cb.addEventListener('click',function(){var done=function(){cb.textContent='Copied';setTimeout(function(){cb.textContent='Copy';},1500);};
+    if(navigator.clipboard){navigator.clipboard.writeText(email).then(done,done);}else{done();}});}
+  var f=document.getElementById('contactForm');
+  if(f){f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f);
+    var body='Hi Sharren,\n\n'+d.get('message')+'\n\nFrom: '+d.get('name')+' ('+d.get('email')+')';
+    window.location.href='mailto:'+email+'?subject='+encodeURIComponent(d.get('topic')+' - '+d.get('name'))+'&body='+encodeURIComponent(body);});}
+})();

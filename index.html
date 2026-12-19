@@ -13,7 +13,14 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="hero">
+  <header class="topnav">
+    <a class="brand" href="#top"><span class="brand-mark">SR</span><span class="brand-name">Sharren Samantha</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#projects">Projects</a><a href="#games">Games</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    </nav>
+    <span class="badge"><i></i>Open to internships</span>
+  </header>
+  <main class="hero" id="top">
     <div class="hero-inner">
 
       <!-- Dark mode toggle -->
@@ -88,7 +95,11 @@
 
 
 <!-- My Projects -->
-<h2 class="section-title">My Projects</h2>
+<div class="hero-actions">
+        <a class="btn btn-primary" href="#contact">Contact me</a>
+        <a class="btn btn-ghost" href="#projects">View my projects</a>
+      </div>
+      <h2 class="section-title" id="projects">My Projects</h2>
 <div class="projects-grid">
   <!-- Threadsage -->
   <div class="project-card" data-image="Threadsage ss.png">
@@ -138,7 +149,7 @@
 
 
 <!-- Published Games -->
-<h2 class="section-title">Published Games</h2>
+<h2 class="section-title" id="games">Published Games</h2>
 <div class="projects-grid">
   <div class="project-card">
     <h3 class="project-title">Bible Picture Puzzle</h3>
@@ -208,7 +219,7 @@
 </div>
 
             <!-- Education & Experience -->
-      <h2 class="section-title">Education</h2>
+      <h2 class="section-title" id="education">Education</h2>
       <div class="timeline timeline--clean">
         <div class="timeline-item">
           <div class="timeline-date">2026 – 2027</div>
@@ -240,7 +251,7 @@
         </div>
       </div>
 
-     <h2 class="section-title">Work Experience</h2>
+     <h2 class="section-title" id="experience">Work Experience</h2>
     <div class="timeline timeline--clean">
       <div class="timeline-item">
         <div class="timeline-date">Jun 2026 – Sep 2026</div>
@@ -293,7 +304,7 @@
       </div>
     </div>
 
-      <h2 class="section-title">Skills & Achievements</h2>
+      <h2 class="section-title" id="skills">Skills & Achievements</h2>
         <div class="skills-section">
           <div class="skills-group">
             <h3 class="skills-group-title">Certifications & Languages</h3>
@@ -342,10 +353,43 @@
             </ul>
           </div>
         </div>
+<h2 class="section-title" id="track">Track Record</h2>
+      <div class="track-pills"><span>Siloam Hospitals</span><span>Lippo Group</span><span>Somsoma</span><span>Erajaya x Bosshire</span><span>Seek Tour</span><span>Panorama Tour</span><span>KIDSART</span><span>Caring With Love</span><span>Warisan Restaurant</span><span>PPI Spanyol</span></div>
+      <div class="edu-card">
+        <h3>Education</h3>
+        <p><strong>Beijing Institute of Technology</strong> — Bachelor of Commerce (International Economics and Trade), full scholarship, 2024–2028</p>
+        <p><strong>Universidad de Sevilla</strong> — Erasmus exchange, Business Sciences and Economics, 2026–2027</p>
+        <p><strong>Sekolah Pelita Harapan</strong> — IB Diploma, 2021–2024</p>
+      </div>
+
+      <h2 class="section-title" id="contact">Let’s talk</h2>
+      <div class="contact-grid">
+        <div class="contact-left">
+          <p class="contact-intro">Looking for an intern, a teammate or a design and development partner? Tell me what you have in mind and I will reply soon.</p>
+          <div class="info-card"><span class="info-label">My local time</span><strong id="localTime">--:--</strong><span class="info-sub">Spain (CET) · flexible for Asia and Europe calls</span></div>
+          <div class="info-card"><span class="info-label">Email</span><strong>sharrensamantha@gmail.com</strong><button type="button" class="copy-btn" id="copyEmail">Copy</button></div>
+          <a class="info-card info-link" href="https://www.linkedin.com/in/sharrensamantha12/" target="_blank" rel="noopener noreferrer"><span class="info-label">LinkedIn</span><strong>Connect with me →</strong></a>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <label>Your name<input name="name" required autocomplete="name"></label>
+          <label>Your email<input name="email" type="email" required autocomplete="email"></label>
+          <label>What is this about?
+            <select name="topic"><option>Internship opportunity</option><option>Job opportunity</option><option>Design or development project</option><option>Just saying hi</option></select>
+          </label>
+          <label>Message<textarea name="message" rows="4" required></textarea></label>
+          <button class="btn btn-primary" type="submit">Send message</button>
+          <p class="form-note" id="formNote">This opens your email app with the message ready to send.</p>
+        </form>
+      </div>
       </div>
   </main>
   <div class="penguin" aria-hidden="true"><svg viewBox="0 0 48 56" width="44" height="52"><ellipse cx="24" cy="32" rx="16" ry="21" fill="#1C2440"/><ellipse cx="24" cy="36" rx="10" ry="15" fill="#EEF2F6"/><circle cx="18" cy="22" r="2" fill="#1C2440"/><circle cx="30" cy="22" r="2" fill="#1C2440"/><circle cx="18.6" cy="21.4" r=".7" fill="#fff"/><circle cx="30.6" cy="21.4" r=".7" fill="#fff"/><path d="M21 26h6l-3 4z" fill="#D6B998"/><ellipse cx="17" cy="53" rx="5" ry="2.2" fill="#D6B998"/><ellipse cx="31" cy="53" rx="5" ry="2.2" fill="#D6B998"/></svg></div>
 
+  <footer class="site-footer">
+    <strong>Sharren Samantha Ruslan · 王金心</strong>
+    <span>Software &amp; game developer and IB Diploma awardee, building things that bring people together.</span>
+    <span>Based between Spain, China and Indonesia · <a href="#contact">Contact</a> · <a href="https://www.linkedin.com/in/sharrensamantha12/" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
+  </footer>
   <script src="app.js"></script>
 </body>
 </html>
